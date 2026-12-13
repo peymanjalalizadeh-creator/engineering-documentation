@@ -73,4 +73,14 @@ Industrial Engineering Documentation | Mechanical Design, Hydraulic Systems and 
 - بالابر بابکت : https://tarabobcat.com/product/scrissor-bobcat/
 
  
- 
+
+## Related Projects
+
+- [TARA BOBCAT](https://github.com/peymanjalalizadeh-creator/tara-bobcat)
+
+- [Bobcat Attachments](https://github.com/peymanjalalizadeh-creator/bobcat-attachments)
+
+- [Tractor Attachments](https://github.com/peymanjalalizadeh-creator/tractor-attachments)
+
+- [Paydar Tajhiz Peyman](https://github.com/peymanjalalizadeh-creator/paydar-tajhiz-peyman)
+
