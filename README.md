@@ -84,3 +84,15 @@ Industrial Engineering Documentation | Mechanical Design, Hydraulic Systems and 
 
 - [Paydar Tajhiz Peyman](https://github.com/peymanjalalizadeh-creator/paydar-tajhiz-peyman)
 
+
+- [snow-removal-equipment](https://github.com/peymanjalalizadeh-creator/snow-removal-equipment)
+
+- [industrial-sweepers](https://github.com/peymanjalalizadeh-creator/industrial-sweepers)
+
+
+- [Bobcat Attachments](https://github.com/peymanjalalizadeh-creator/bobcat-attachments)
+
+- [Tractor Attachments](https://github.com/peymanjalalizadeh-creator/tractor-attachments)
+
+- [Paydar Tajhiz Peyman](https://github.com/peymanjalalizadeh-creator/paydar-tajhiz-peyman)
+
